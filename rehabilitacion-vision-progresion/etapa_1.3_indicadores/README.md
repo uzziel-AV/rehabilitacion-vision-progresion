@@ -236,7 +236,7 @@ La simetría se validó contra Kinect (sección 6.1) y, además, directamente a 
 | Simetría, persona 1 vs persona 2 | 12 | −5,8 | 14,3 | 8,1 | 0,85 |
 | Ángulo, persona 1 − persona 2 (°) | 48 | 3,3 | 6,6 | 2,5 | 0,95 |
 
-- Con la regla de ROM mínimo de 10°, 11 de los 12 clips aplican (el clip de rodilla de P001 tiene ROM manual de 1,7° y 9,7°); en esos 11 el error medio de la simetría frente al pipeline es 11,6 puntos porcentuales y r = 0,94. La clasificación asimétrico/simétrico (umbral 50 %) coincide en 10 de 12.
+- Con la regla de ROM mínimo de 10°, 11 de los 12 clips aplican (el clip de rodilla de P001 tiene ROM manual de 1,7° y 9,7°); en esos 11 el error medio de la simetría frente al pipeline es 11,6 puntos porcentuales y r = 0,94. La clasificación asimétrico/simétrico (umbral 50 %) coincide en 10 de esos 11.
 - El pipeline da simetrías más altas que las manuales cuando un lado tiene un error de tracking en un solo cuadro (por ejemplo, hombro derecho de P008: 139° el pipeline, 171° a mano).
 - Entre personas, 47 de las 48 mediciones de ángulo difieren en promedio 3,7° (mediana 2,2°, r = 0,997). La otra, hombro izquierdo de P005 en el cuadro 73 (170° la persona 1, 29° la persona 2, 172° el pipeline), corresponde a un lado distinto del brazo y se excluye de ese cálculo; por ella la simetría de ese clip y el resumen de la tabla difieren entre personas.
 - Son 12 clips y dos personas: es evidencia exploratoria.
