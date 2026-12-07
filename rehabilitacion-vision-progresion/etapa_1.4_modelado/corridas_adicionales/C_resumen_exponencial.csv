@@ -1,0 +1,3 @@
+articulacion,n_ajustes,tau_verdadero,tau_mediana,tau_p25,tau_p75,pct_tau_en_limite,mejora_pct_exp_mediana,pct_gana_exp_a_recta,pct_gana_exp_a_cuadratica,pct_gana_cuad_a_recta
+codo,1600,3.3,3.35,2.33,5.04,3.88,39.17,75.5,54.94,72.38
+hombro,1600,3.3,3.34,2.48,4.89,2.12,38.77,83.62,61.38,80.44

@@ -1,0 +1,3 @@
+articulacion,rom_completo_medio,sigma_rom,sd_empirica_error,mdc95,n_pares_vel,sigma_log_vel,lados_descartados,lados_totales,fuente_ruido
+hombro,156.9088241667859,6.73885184697504,13.98920649916704,18.67914432655756,12,0.2777477690849162,4,31,error del ROM frente a la medición manual (n = 12)
+codo,133.9263505920877,6.73885184697504,13.98920649916704,18.67914432655756,8,0.3063466614792666,5,29,error del ROM frente a la medición manual (n = 12)

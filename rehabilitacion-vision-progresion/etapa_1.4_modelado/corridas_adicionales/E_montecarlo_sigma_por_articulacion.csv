@@ -1,0 +1,9 @@
+configuracion,escenario,articulacion,OLS: sesgo,OLS: error abs,OLS: % pend. signif.,OLS: % supera MDC,OLS: % alerta o confirmado,OLS: % confirmado (pend.+MDC),OLS: % solo alerta,Theil-Sen: sesgo,Theil-Sen: error abs,Theil-Sen: % pend. signif.,Theil-Sen: % supera MDC,Theil-Sen: % alerta o confirmado,Theil-Sen: % confirmado (pend.+MDC),Theil-Sen: % solo alerta,simetria OLS: % pend. signif.,simetria Theil-Sen: % pend. signif.
+E: σ por articulación (hombro y codo),mejora_lineal,codo,-0.0,0.3,99.98,98.6,99.98,98.6,1.38,0.0,0.32,99.8,98.08,99.88,98.0,1.8,46.12,41.12
+E: σ por articulación (hombro y codo),mejora_lineal,hombro,0.0,0.9,75.6,28.98,75.9,28.68,46.92,0.0,0.95,68.55,31.75,71.05,29.25,39.3,31.78,28.12
+E: σ por articulación (hombro y codo),mejora_meseta,codo,0.01,0.3,99.45,97.7,99.6,97.55,1.9,-0.09,0.36,97.2,95.32,98.95,93.58,3.62,38.92,32.7
+E: σ por articulación (hombro y codo),mejora_meseta,hombro,-0.01,0.9,61.9,20.58,62.38,20.1,41.8,-0.03,0.97,52.8,24.12,56.68,20.25,32.55,21.4,18.02
+E: σ por articulación (hombro y codo),retroceso,codo,0.0,0.29,98.88,84.35,98.98,84.25,14.62,-0.0,0.31,97.0,80.35,97.7,79.65,17.35,24.02,20.28
+E: σ por articulación (hombro y codo),retroceso,hombro,-0.02,0.89,40.35,4.95,40.45,4.85,35.5,-0.01,0.94,35.33,7.85,37.08,6.1,29.22,18.75,16.5
+E: σ por articulación (hombro y codo),sin_cambio,codo,-0.0,0.3,5.4,0.18,5.45,0.12,5.28,-0.0,0.32,4.7,0.32,4.85,0.18,4.52,4.85,4.58
+E: σ por articulación (hombro y codo),sin_cambio,hombro,-0.01,0.92,4.9,0.12,4.92,0.1,4.8,-0.0,0.97,4.38,0.27,4.55,0.1,4.28,5.5,4.82

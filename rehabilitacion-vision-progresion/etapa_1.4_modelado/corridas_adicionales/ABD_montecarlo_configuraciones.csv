@@ -1,0 +1,33 @@
+configuracion,escenario,articulacion,OLS: sesgo,OLS: error abs,OLS: % pend. signif.,OLS: % supera MDC,OLS: % alerta o confirmado,OLS: % confirmado (pend.+MDC),OLS: % solo alerta,Theil-Sen: sesgo,Theil-Sen: error abs,Theil-Sen: % pend. signif.,Theil-Sen: % supera MDC,Theil-Sen: % alerta o confirmado,Theil-Sen: % confirmado (pend.+MDC),Theil-Sen: % solo alerta,simetria OLS: % pend. signif.,simetria Theil-Sen: % pend. signif.
+"base (ruido gaussiano, como en la 1.4)",mejora_lineal,codo,0.01,0.45,97.52,83.62,97.58,83.58,13.95,0.01,0.48,95.78,81.32,96.68,80.42,15.35,90.15,85.45
+"base (ruido gaussiano, como en la 1.4)",mejora_lineal,hombro,0.0,0.45,99.68,94.02,99.68,94.02,5.65,0.0,0.48,99.02,91.68,99.38,91.32,7.7,96.55,93.72
+"base (ruido gaussiano, como en la 1.4)",mejora_meseta,codo,-0.0,0.46,92.12,73.8,92.45,73.47,18.65,-0.07,0.51,84.4,70.8,89.22,65.97,18.42,78.1,65.0
+"base (ruido gaussiano, como en la 1.4)",mejora_meseta,hombro,-0.01,0.45,97.5,88.82,97.85,88.48,9.02,-0.1,0.52,92.52,84.7,95.95,81.27,11.25,88.4,76.18
+"base (ruido gaussiano, como en la 1.4)",retroceso,codo,0.01,0.44,81.6,34.33,81.77,34.15,47.45,0.01,0.47,74.92,36.0,76.9,34.02,40.9,68.73,61.35
+"base (ruido gaussiano, como en la 1.4)",retroceso,hombro,0.0,0.45,92.35,53.95,92.6,53.7,38.65,0.0,0.48,86.85,53.32,88.35,51.82,35.02,82.88,75.75
+"base (ruido gaussiano, como en la 1.4)",sin_cambio,codo,0.01,0.45,5.32,0.05,5.35,0.02,5.3,0.01,0.48,4.92,0.27,5.12,0.08,4.85,5.18,4.92
+"base (ruido gaussiano, como en la 1.4)",sin_cambio,hombro,0.0,0.44,4.68,0.08,4.68,0.08,4.6,0.0,0.46,4.15,0.35,4.35,0.15,4.0,4.72,3.78
+A: simetría con ruido medido,mejora_lineal,codo,-0.0,0.45,97.15,81.53,97.25,81.42,15.72,0.01,0.48,95.35,79.72,96.15,78.92,16.42,40.5,36.12
+A: simetría con ruido medido,mejora_lineal,hombro,0.0,0.45,99.68,94.6,99.8,94.48,5.2,0.0,0.48,98.7,91.65,99.18,91.18,7.52,47.05,42.35
+A: simetría con ruido medido,mejora_meseta,codo,0.01,0.45,92.5,74.08,93.15,73.42,19.08,-0.04,0.51,85.15,69.75,89.2,65.7,19.45,33.5,27.78
+A: simetría con ruido medido,mejora_meseta,hombro,0.0,0.45,97.18,88.42,97.48,88.12,9.05,-0.08,0.52,91.95,84.08,95.6,80.42,11.52,33.32,28.6
+A: simetría con ruido medido,retroceso,codo,0.0,0.44,81.85,35.3,82.08,35.08,46.78,-0.0,0.47,75.72,37.2,77.92,35.0,40.72,22.52,19.2
+A: simetría con ruido medido,retroceso,hombro,-0.01,0.44,93.25,54.5,93.32,54.42,38.82,-0.01,0.47,88.08,53.3,89.8,51.58,36.5,23.48,20.0
+A: simetría con ruido medido,sin_cambio,codo,-0.0,0.45,5.4,0.18,5.45,0.12,5.28,-0.0,0.48,4.7,0.32,4.85,0.18,4.52,4.75,4.3
+A: simetría con ruido medido,sin_cambio,hombro,-0.0,0.46,4.9,0.12,4.92,0.1,4.8,-0.0,0.48,4.38,0.27,4.55,0.1,4.28,4.82,4.08
+B: con fallas de seguimiento (8 % de las sesiones),mejora_lineal,codo,-0.01,0.87,68.18,73.92,81.03,61.08,7.1,-0.0,0.6,80.4,77.55,89.02,68.92,11.48,31.48,29.6
+B: con fallas de seguimiento (8 % de las sesiones),mejora_lineal,hombro,0.04,0.85,77.03,86.3,88.98,74.35,2.68,0.02,0.59,87.7,89.72,95.43,82.0,5.7,37.45,36.35
+B: con fallas de seguimiento (8 % de las sesiones),mejora_meseta,codo,0.02,0.85,60.65,68.27,76.12,52.8,7.85,-0.04,0.59,67.75,69.58,82.08,55.25,12.5,25.42,22.88
+B: con fallas de seguimiento (8 % de las sesiones),mejora_meseta,hombro,0.01,0.87,69.12,79.5,83.78,64.85,4.28,-0.08,0.61,76.9,82.55,90.3,69.15,7.75,27.1,24.0
+B: con fallas de seguimiento (8 % de las sesiones),retroceso,codo,-0.0,0.86,47.35,40.28,59.78,27.85,19.5,-0.0,0.59,57.72,38.9,65.68,30.95,26.78,17.35,16.58
+B: con fallas de seguimiento (8 % de las sesiones),retroceso,hombro,0.0,0.87,54.68,53.1,69.38,38.4,16.28,0.01,0.59,67.85,53.62,76.98,44.5,23.35,19.5,17.3
+B: con fallas de seguimiento (8 % de las sesiones),sin_cambio,codo,-0.0,0.88,4.9,10.27,12.98,2.2,2.7,-0.01,0.6,4.85,3.85,8.05,0.65,4.2,4.68,4.28
+B: con fallas de seguimiento (8 % de las sesiones),sin_cambio,hombro,-0.01,0.86,4.0,10.65,12.5,2.15,1.85,-0.01,0.59,4.12,4.55,7.45,1.23,2.9,4.47,3.58
+B2: fallas 15 % de las sesiones,mejora_lineal,codo,-0.03,1.14,50.75,69.53,72.55,47.72,3.02,-0.01,0.74,65.62,75.12,82.4,58.35,7.28,26.08,25.52
+B2: fallas 15 % de las sesiones,mejora_lineal,hombro,0.06,1.09,62.18,81.42,82.85,60.75,1.42,0.04,0.72,75.75,86.7,90.82,71.62,4.12,32.98,31.37
+B2: fallas 15 % de las sesiones,mejora_meseta,codo,0.04,1.1,44.8,65.77,68.97,41.6,3.2,-0.02,0.72,54.5,69.42,77.48,46.45,8.05,20.85,19.48
+B2: fallas 15 % de las sesiones,mejora_meseta,hombro,-0.0,1.11,52.65,74.9,77.12,50.42,2.22,-0.08,0.73,62.2,80.35,85.3,57.25,4.95,23.25,20.58
+B2: fallas 15 % de las sesiones,retroceso,codo,-0.01,1.12,31.1,44.08,51.85,23.33,7.78,-0.01,0.73,45.02,42.32,60.42,26.92,18.1,14.45,14.22
+B2: fallas 15 % de las sesiones,retroceso,hombro,0.01,1.11,36.4,52.3,59.65,29.05,7.35,0.02,0.72,52.85,55.58,70.62,37.8,15.05,16.88,15.42
+B2: fallas 15 % de las sesiones,sin_cambio,codo,0.01,1.12,4.15,17.75,18.82,3.08,1.08,-0.01,0.73,4.62,11.4,14.5,1.52,3.1,4.55,4.72
+B2: fallas 15 % de las sesiones,sin_cambio,hombro,-0.0,1.1,4.1,18.15,19.05,3.2,0.9,-0.01,0.72,4.32,11.32,13.65,2.0,2.33,4.52,4.1
